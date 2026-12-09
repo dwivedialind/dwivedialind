@@ -1,29 +1,37 @@
-<h1 align="center">Hi 👋, I'm Alind Dwivedi</h1>
-<h3 align="center">Software Engineer at Pattern | Building with AI</h3>
+# Hi, I'm Alind Dwivedi 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dwivedialind&label=Profile%20views&color=0e75b6&style=flat" alt="dwivedialind" /> </p>
+**Software Engineer — Full-Stack (TypeScript / Node.js) & Agentic AI**  
+Pune, India · 3+ Years Experience · Open to Full-Stack, Backend & AI Engineer Roles (Pune / Bengaluru / Hyderabad / Remote)
 
-## What I'm Working On
-- AI Engineering: LLMs, RAG, Agents, MCP
-- Full-stack development with React & TypeScript
-- Exploring autonomous multi-agent systems
+[[https://img.shields.io/badge/LinkedIn-alind--dwivedi-0A66C2?style=flat-square&logo=linkedin]](https://linkedin.com/in/alind-dwivedi)
+[[https://img.shields.io/badge/Email-dwivedialind%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white]](mailto:dwivedialind@gmail.com)
 
-## Currently Learning
-- LLM Engineering (OpenAI, Anthropic, Gemini, HuggingFace)
-- Agentic AI (OpenAI Agents SDK, CrewAI, LangGraph, AutoGen)
-- Production AI (AWS, Docker, Terraform)
+---
 
+### What I Build
+Full-stack engineer focused on **TypeScript, React, Node.js/Express, and Python**, shipping scalable web apps, data-integrated backend APIs, and production **Agentic AI / MCP** systems.
 
-- 📫 How to reach me **dwivedialind@gmail.com**
+- **Software Engineer 1 @ Pattern (Sep 2024 – Dec 2026)**
+  - **Destiny 2.0 (AdTech Platform):** Built React/TypeScript frontend modules (product groups, budget pacing, bulk keyword tools), migrated state from `localStorage` to `IndexedDB` (`localforage`), built Airflow/Snowflake reporting workflows, and extended Walmart ad automation in Ruby on Rails & Sidekiq.
+  - **Pi & Pi Sensors (Agentic AI & Alerting):** Engineered Walmart analytics tools on the Pi **FastMCP** server (Python, Pydantic) with token budgeting, delivered Pi Workspaces features end-to-end (React/TypeScript, AWS S3 uploads), and built TypeScript/Express.js APIs for operational alerts via **n8n**.
+- **Systems Engineer @ Infosys (EdgeVerve) (Dec 2021 – May 2023)**
+  - Customized enterprise treasury & banking modules in **Java, Spring Boot, and PL/SQL** and tuned stored procedures, batch scripts, and integration interfaces.
 
-## Connect
-- [Portfolio](https://dwivedialind.github.io/alind-portfolio/)
-- [LinkedIn](https://www.linkedin.com/in/alind-d-0a8291112/)
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+### Tech Stack
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=dwivedialind&show_icons=true&locale=en&layout=compact" alt="dwivedialind" /></p>
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages** | TypeScript, JavaScript (ES6+), Python, SQL, Ruby, Java, PL/SQL |
+| **Frontend** | React, IndexedDB (`localforage`), Tailwind CSS, HTML5, CSS3 |
+| **Backend & APIs** | Node.js, Express.js, REST APIs, Redis, Background Jobs, Ruby on Rails, Sidekiq, Spring Boot |
+| **Data & Cloud** | PostgreSQL, AWS (S3, Lambda), Docker / Podman, Git, Snowflake, Apache Airflow |
+| **Agentic AI & Observability** | AI Agents, MCP (`FastMCP`), Vercel AI SDK, Tool Calling, Pydantic, Evals / Guardrails, n8n, OpenTelemetry, Datadog |
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dwivedialind&" alt="dwivedialind" /></p>
+---
 
+### Education & Certifications
+- **PG Diploma in Advanced Computing (PG-DAC)** — SunBeam Institute of Information Technology (CDAC), Pune-Karad (2024 · **83.75%, All India Rank 4**)
+- **B.Tech, Mechanical Engineering** — Indira Gandhi Engineering College (2017 – 2021 · 7.83 CGPA)
+- **Anthropic Certifications (2026):** Claude Code 101 · Introduction to Agent Skills · Introduction to Subagents
