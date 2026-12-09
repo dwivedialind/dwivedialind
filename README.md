@@ -3,8 +3,7 @@
 **Software Engineer — Full-Stack (TypeScript / Node.js) & Agentic AI**  
 Pune, India · 3+ Years Experience · Open to Full-Stack, Backend & AI Engineer Roles (Pune / Bengaluru / Hyderabad / Remote)
 
-[[https://img.shields.io/badge/LinkedIn-alind--dwivedi-0A66C2?style=flat-square&logo=linkedin]](https://linkedin.com/in/alind-dwivedi)
-[[https://img.shields.io/badge/Email-dwivedialind%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white]](mailto:dwivedialind@gmail.com)
+<a>https://www.linkedin.com/in/alind-dwivedi/</a>
 
 ---
 
